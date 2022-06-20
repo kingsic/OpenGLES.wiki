@@ -27,9 +27,9 @@ uniform mat4 lightPosition；// 光源位置
 
 ### attribute
 只能在vertex shader中使用，不能在fragment shader 中声明和使用
-* 在application中，glBindAttributeLocation()函数，来绑定每个变量的位置
-* 然后再使用glVertexAttributePointer()为变量赋值
-* 可以使用glGetAttributeLocation()来获取变量
+* 在application中，glBindAttribLocation()函数，来绑定每个变量的位置
+* 然后再使用glVertexAttribPointer()为变量赋值
+* 可以使用glGetAttribLocation()来获取变量
 
 使用场景：
 * 顶点坐标/法线/纹理坐标/顶点颜色等

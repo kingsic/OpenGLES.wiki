@@ -3,6 +3,7 @@
 * varying
 * attribute
 * uniform
+* Samplers
 
 ### uniform
 外部application传递给vertex/fragment shader 变量修饰
@@ -50,5 +51,9 @@ vsh：顶点着色器
 fsh：片元着色器
 
 后缀名是给开发者看的
+
+### Samplers
+* 一种特殊的 uniform，用于呈现纹理。sampler 可用于顶点着色器和片元着色器
+
 
 
